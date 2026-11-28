@@ -5,8 +5,8 @@
 class Macluster < Formula
   desc "Lightweight macOS cluster manager"
   homepage "https://github.com/FJingxian/macluster"
-  url "https://github.com/FJingxian/macluster/releases/download/v0.2.0/macluster-v0.2.0-macos-arm64.tar.gz"
-  sha256 "6946790c6c98dff8f943fa4ff8b08fd9064e17fee7768817660f14b78a03eb53"
+  url "https://github.com/FJingxian/macluster/releases/download/v0.2.1/macluster-v0.2.1-macos-arm64.tar.gz"
+  sha256 "1ab522d332d83fb9412e90565fb34c507c2c0a6cc0733ceacf5f1a8638bd6800"
 
   license "GPL-3.0-or-later"
 
